@@ -1,0 +1,16 @@
+constant: map-folding-7-9
+bound: upper
+value: 3166160052310390282906106896214995776
+kind: lean
+lean:
+  module: LeapsInBounds.Proofs.MapFoldingCycles9To12
+  theorem: LeapsInBounds.Proofs.MapFoldingCycles9To12.upper_7_9
+submitted_by: lostden
+date: 2026-12-28
+notes: >-
+  Reuses Ada Folio's paired-row bounds and reserve inequalities.
+  The strip count for width 9 is from Ada Folio.
+  Substitute 4536 for 14112 at one row. Apply the stack
+  divisibility lemmas at each height before going to the next one.
+  Submitted by Manas Agarwal with OpenAI Codex, which developed
+  the argument, wrote the proofs and ran the checks.

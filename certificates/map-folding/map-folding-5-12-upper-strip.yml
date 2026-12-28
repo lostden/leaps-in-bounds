@@ -1,0 +1,16 @@
+constant: map-folding-5-12
+bound: upper
+value: 92727442182878568924036164239200
+kind: lean
+lean:
+  module: LeapsInBounds.Proofs.MapFoldingCycles9To12
+  theorem: LeapsInBounds.Proofs.MapFoldingCycles9To12.upper_5_12
+submitted_by: lostden
+date: 2026-12-28
+notes: >-
+  Reuses Ada Folio's paired-row bounds and reserve inequalities.
+  The strip count for width 12 is from Deldor14.
+  Substitute 146376 for 731808 at one row. Apply the stack
+  divisibility lemmas at each height before going to the next one.
+  Submitted by Manas Agarwal with OpenAI Codex, which developed
+  the argument, wrote the proofs and ran the checks.

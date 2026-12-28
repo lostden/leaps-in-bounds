@@ -1,0 +1,74 @@
+Map folding, 28 December 2026. Manas Agarwal with OpenAI Codex.
+Self-check on Windows, Lean 4.36.0, PyYAML. Local paths abbreviated.
+Project proof sources including imports, in UTF-8 bytes with LF line endings.
+LeapsInBounds.Proofs.MapFoldingCycles9To12: 61 files, 624899 bytes
+LeapsInBounds.Proofs.MapFoldingCycles13To15: 58 files, 633508 bytes
+LeapsInBounds.Proofs.MapFoldingCycles16To18: 62 files, 709309 bytes
+
+Earlier proof modules are dependencies. Only the five new modules are replayed.
+Output from python3 verify_cycles.py
+
+Running lake build LeapsInBounds.Proofs.MapFoldingStripStep LeapsInBounds.Proofs.FoldingCycles LeapsInBounds.Proofs.MapFoldingCycles9To12 LeapsInBounds.Proofs.MapFoldingCycles13To15 LeapsInBounds.Proofs.MapFoldingCycles16To18
+✔ [2408/2425] Built LeapsInBounds.Proofs.FoldingCycles (63s)
+✔ [3091/3121] Built LeapsInBounds.Proofs.Staircase.Pinned (31s)
+✔ [3109/3127] Built LeapsInBounds.Proofs.Staircase.Edge (19s)
+✔ [3125/3131] Built LeapsInBounds.Proofs.MapFoldingCycles9To12 (36s)
+✔ [6528/6541] Built LeapsInBounds.Proofs.MapFoldingCycles13To15 (55s)
+✔ [6540/6541] Built LeapsInBounds.Proofs.MapFoldingCycles16To18 (82s)
+Build completed successfully (6541 jobs).
+Running lake env python3 verify_cycles.py --inside-lake
+Running leanchecker -v LeapsInBounds.Proofs.MapFoldingStripStep
+replaying LeapsInBounds.Proofs.MapFoldingStripStep
+Kernel replay passed for LeapsInBounds.Proofs.MapFoldingStripStep
+Running leanchecker -v LeapsInBounds.Proofs.FoldingCycles
+replaying LeapsInBounds.Proofs.FoldingCycles
+Kernel replay passed for LeapsInBounds.Proofs.FoldingCycles
+Running leanchecker -v LeapsInBounds.Proofs.MapFoldingCycles9To12
+replaying LeapsInBounds.Proofs.MapFoldingCycles9To12
+Kernel replay passed for LeapsInBounds.Proofs.MapFoldingCycles9To12
+Running leanchecker -v LeapsInBounds.Proofs.MapFoldingCycles13To15
+replaying LeapsInBounds.Proofs.MapFoldingCycles13To15
+Kernel replay passed for LeapsInBounds.Proofs.MapFoldingCycles13To15
+Running leanchecker -v LeapsInBounds.Proofs.MapFoldingCycles16To18
+replaying LeapsInBounds.Proofs.MapFoldingCycles16To18
+Kernel replay passed for LeapsInBounds.Proofs.MapFoldingCycles16To18
+Running lean --run <temp>/StatementChecks.lean <temp>/strip-check.json
+Checked statement and axiom dependencies for map-folding-7-8-upper-cycle.
+Checked statement and axiom dependencies for map-folding-6-9-upper-cycle.
+Checked statement and axiom dependencies for map-folding-7-9-upper-strip.
+Checked statement and axiom dependencies for map-folding-6-10-upper-cycle.
+Checked statement and axiom dependencies for map-folding-7-10-upper-strip.
+Checked statement and axiom dependencies for map-folding-5-11-upper-strip.
+Checked statement and axiom dependencies for map-folding-6-11-upper-cycle.
+Checked statement and axiom dependencies for map-folding-7-11-upper-strip.
+Checked statement and axiom dependencies for map-folding-5-12-upper-strip.
+Checked statement and axiom dependencies for map-folding-6-12-upper-cycle.
+Checked statement and axiom dependencies for map-folding-7-12-upper-strip.
+Running lean --run <temp>/StatementChecks.lean <temp>/strip-check.json
+Checked statement and axiom dependencies for map-folding-5-13-upper-strip.
+Checked statement and axiom dependencies for map-folding-6-13-upper-cycle.
+Checked statement and axiom dependencies for map-folding-7-13-upper-strip.
+Checked statement and axiom dependencies for map-folding-4-14-upper-cycle.
+Checked statement and axiom dependencies for map-folding-5-14-upper-strip.
+Checked statement and axiom dependencies for map-folding-6-14-upper-cycle.
+Checked statement and axiom dependencies for map-folding-7-14-upper-strip.
+Checked statement and axiom dependencies for map-folding-4-15-upper-cycle.
+Checked statement and axiom dependencies for map-folding-5-15-upper-strip.
+Checked statement and axiom dependencies for map-folding-6-15-upper-cycle.
+Checked statement and axiom dependencies for map-folding-7-15-upper-strip.
+Running lean --run <temp>/StatementChecks.lean <temp>/strip-check.json
+Checked statement and axiom dependencies for map-folding-3-16-upper-strip.
+Checked statement and axiom dependencies for map-folding-5-16-upper-strip.
+Checked statement and axiom dependencies for map-folding-6-16-upper-cycle.
+Checked statement and axiom dependencies for map-folding-7-16-upper-strip.
+Checked statement and axiom dependencies for map-folding-3-17-upper-strip.
+Checked statement and axiom dependencies for map-folding-4-17-upper-cycle.
+Checked statement and axiom dependencies for map-folding-5-17-upper-strip.
+Checked statement and axiom dependencies for map-folding-6-17-upper-cycle.
+Checked statement and axiom dependencies for map-folding-7-17-upper-strip.
+Checked statement and axiom dependencies for map-folding-3-18-upper-strip.
+Checked statement and axiom dependencies for map-folding-4-18-upper-cycle.
+Checked statement and axiom dependencies for map-folding-5-18-upper-strip.
+Checked statement and axiom dependencies for map-folding-6-18-upper-cycle.
+Checked statement and axiom dependencies for map-folding-7-18-upper-strip.
+Checked all five new modules and all 36 bounds.

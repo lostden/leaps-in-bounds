@@ -1,0 +1,16 @@
+constant: map-folding-7-16
+bound: upper
+value: 1280472011637684993226387345099728478968317144607499879310612160
+kind: lean
+lean:
+  module: LeapsInBounds.Proofs.MapFoldingCycles16To18
+  theorem: LeapsInBounds.Proofs.MapFoldingCycles16To18.upper_7_16
+submitted_by: lostden
+date: 2026-12-28
+notes: >-
+  Reuses Ada Folio's paired-row bounds and reserve inequalities.
+  The strip count for width 16 is from weiwenlan.
+  Substitute 16861984 for 147232800 at one row. Apply the stack
+  divisibility lemmas at each height before going to the next one.
+  Submitted by Manas Agarwal with OpenAI Codex, which developed
+  the argument, wrote the proofs and ran the checks.

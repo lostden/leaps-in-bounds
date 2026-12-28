@@ -1,0 +1,16 @@
+constant: map-folding-5-18
+bound: upper
+value: 20644419127248747135540976307644723469288395092120
+kind: lean
+lean:
+  module: LeapsInBounds.Proofs.MapFoldingCycles16To18
+  theorem: LeapsInBounds.Proofs.MapFoldingCycles16To18.upper_5_18
+submitted_by: lostden
+date: 2026-12-28
+notes: >-
+  Reuses Ada Folio's paired-row bounds and reserve inequalities.
+  Start at weiwenlan's width 16 and use the one-column extension.
+  Substitute 1536548292 for 2127513960 at one row. Apply the stack
+  divisibility lemmas at each height before going to the next one.
+  Submitted by Manas Agarwal with OpenAI Codex, which developed
+  the argument, wrote the proofs and ran the checks.

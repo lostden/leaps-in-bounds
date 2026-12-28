@@ -1,0 +1,15 @@
+constant: map-folding-6-15
+bound: upper
+value: 296657154680422111062410401865947999752114133440
+kind: lean
+lean:
+  module: LeapsInBounds.Proofs.MapFoldingCycles13To15
+  theorem: LeapsInBounds.Proofs.MapFoldingCycles13To15.upper_6_15
+submitted_by: lostden
+date: 2026-12-28
+notes: >-
+  Round down Ada Folio's paired-row bound to a multiple of 360.
+  Rooting and reversing the stack give a factor twice the area.
+  A middle axis fixing three cells gives a second pairing.
+  Submitted by Manas Agarwal with OpenAI Codex, which developed
+  the argument, wrote the proofs and ran the checks.

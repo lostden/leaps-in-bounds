@@ -1,0 +1,14 @@
+constant: map-folding-6-12
+bound: upper
+value: 4260105152687555698740744277086740352
+kind: lean
+lean:
+  module: LeapsInBounds.Proofs.MapFoldingCycles9To12
+  theorem: LeapsInBounds.Proofs.MapFoldingCycles9To12.upper_6_12
+submitted_by: lostden
+date: 2026-12-28
+notes: >-
+  Round down Ada Folio's paired-row bound to a multiple of 144.
+  Rooting and reversing the stack give a factor twice the area.
+  Submitted by Manas Agarwal with OpenAI Codex, which developed
+  the argument, wrote the proofs and ran the checks.
