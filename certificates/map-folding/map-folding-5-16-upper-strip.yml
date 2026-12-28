@@ -1,0 +1,16 @@
+constant: map-folding-5-16
+bound: upper
+value: 31781432434267311035293210075583833769153280
+kind: lean
+lean:
+  module: LeapsInBounds.Proofs.MapFoldingStrip16To18
+  theorem: LeapsInBounds.Proofs.MapFoldingStrip16To18.upper_5_16
+submitted_by: lostden
+date: 2026-12-28
+notes: >-
+  Reuses Ada Folio's paired-row bounds and reserve inequalities.
+  The exact stamp count at width 16 is from weiwenlan.
+  Substituting 16861984 for 147232800 in the three-row bound
+  improves the odd heights through 5 without changing the even heights.
+  Submitted by Manas Agarwal with OpenAI Codex, which developed the
+  substitution, wrote the proofs and ran the checks.

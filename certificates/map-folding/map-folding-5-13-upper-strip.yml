@@ -1,0 +1,16 @@
+constant: map-folding-5-13
+bound: upper
+value: 618970047275960585952289495959450600
+kind: lean
+lean:
+  module: LeapsInBounds.Proofs.MapFoldingStrip13To15
+  theorem: LeapsInBounds.Proofs.MapFoldingStrip13To15.upper_5_13
+submitted_by: lostden
+date: 2026-12-28
+notes: >-
+  Reuses Ada Folio's paired-row bounds and reserve inequalities.
+  The exact stamp count at width 13 is from Deldor14.
+  Substituting 485914 for 2718144 in the three-row bound
+  improves the odd heights through 5 without changing the even heights.
+  Submitted by Manas Agarwal with OpenAI Codex, which developed the
+  substitution, wrote the proofs and ran the checks.

@@ -1,0 +1,16 @@
+constant: map-folding-7-9
+bound: upper
+value: 3166160060345192657146823705818517142
+kind: lean
+lean:
+  module: LeapsInBounds.Proofs.MapFoldingStrip9To12
+  theorem: LeapsInBounds.Proofs.MapFoldingStrip9To12.upper_7_9
+submitted_by: lostden
+date: 2026-12-28
+notes: >-
+  Reuses Ada Folio's paired-row bounds and reserve inequalities.
+  The exact stamp count at width 9 is from Ada Folio.
+  Substituting 4536 for 14112 in the three-row bound
+  improves the odd heights through 7 without changing the even heights.
+  Submitted by Manas Agarwal with OpenAI Codex, which developed the
+  substitution, wrote the proofs and ran the checks.
